@@ -1,0 +1,6 @@
+langgraph
+langgraph-prebuilt
+langgraph-cli[inmem]
+langchain-core
+langchain-mistralai
+python-dotenv
